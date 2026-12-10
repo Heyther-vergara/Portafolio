@@ -1,8 +1,12 @@
 import { Encabezado } from "@/components/Encabezado";
 import { Seccion } from "@/components/Seccion";
 import { TarjetaProyecto } from "@/components/TarjetaProyecto";
+import { FormularioContacto } from "@/components/FormularioContacto";
 import { perfil, servicios } from "@/data/perfil";
 import { proyectos } from "@/data/proyectos";
+
+// Código del formulario en Formspree. Sin él, la sección muestra solo el correo.
+const formspreeId = process.env.NEXT_PUBLIC_FORMSPREE_ID;
 
 export default function Home() {
   return (
@@ -87,6 +91,11 @@ export default function Home() {
           <p className="max-w-xl text-lg text-slate-300">
             Escríbeme y te respondo lo antes posible.
           </p>
+          {formspreeId && (
+            <div className="mt-8">
+              <FormularioContacto formId={formspreeId} correo={perfil.correo} />
+            </div>
+          )}
           <div className="mt-8 flex flex-wrap gap-4">
             <a
               href={`mailto:${perfil.correo}`}
