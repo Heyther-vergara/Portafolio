@@ -25,3 +25,7 @@ pnpm dev        # http://localhost:3000
 - **Textos personales, tecnologías y servicios:** `src/data/perfil.ts`
 - **Proyectos:** `src/data/proyectos.ts`. Para añadir uno, copia un objeto de la lista, cambia sus datos y pon sus imágenes en `public/proyectos/<slug>/`.
 - **Diseño de las secciones:** `src/app/page.tsx` y `src/components/`.
+
+## Formulario de contacto
+
+El formulario usa [Formspree](https://formspree.io). Define la variable de entorno `NEXT_PUBLIC_FORMSPREE_ID` con el código del formulario (en Vercel: Settings → Environment Variables). Si no está definida, la sección de contacto muestra solo el correo y GitHub.
