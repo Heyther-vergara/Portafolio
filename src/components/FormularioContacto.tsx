@@ -5,7 +5,7 @@ import { useState } from "react";
 type Estado = "inicial" | "enviando" | "enviado" | "error";
 
 const campo =
-  "w-full rounded-xl border border-white/10 bg-slate-900/60 px-4 py-3 text-white placeholder:text-slate-500 focus:border-emerald-400 focus:outline-none";
+  "w-full rounded-xl border border-white/10 bg-marino-900 px-4 py-3 text-white placeholder:text-slate-500 focus:border-cielo-400 focus:outline-none";
 
 export function FormularioContacto({
   formId,
@@ -104,7 +104,7 @@ export function FormularioContacto({
       <button
         type="submit"
         disabled={estado === "enviando"}
-        className="justify-self-start rounded-full bg-emerald-500 px-6 py-3 font-medium text-slate-950 transition hover:bg-emerald-400 disabled:opacity-60"
+        className="justify-self-stretch sm:justify-self-start rounded-full bg-cielo-300 px-6 py-3 font-medium text-marino-950 transition hover:bg-cielo-200 disabled:opacity-60"
       >
         {estado === "enviando" ? "Enviando…" : "Enviar mensaje"}
       </button>

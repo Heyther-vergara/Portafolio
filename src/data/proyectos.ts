@@ -10,6 +10,7 @@ export type Proyecto = {
   problema: string;
   destacados: string[];
   tecnologias: string[];
+  ficha: [string, string][];
   demo?: string;
   codigo?: string;
   imagen: { src: string; alt: string; ancho: number; alto: number };
@@ -39,6 +40,14 @@ export const proyectos: Proyecto[] = [
       "Vitest",
       "Playwright",
       "Vercel",
+    ],
+    ficha: [
+      ["Lenguaje", "TypeScript"],
+      ["Framework", "Next.js 16"],
+      ["Base de datos", "Supabase"],
+      ["Acceso", "Google OAuth"],
+      ["Pruebas", "Vitest · Playwright"],
+      ["Despliegue", "Vercel"],
     ],
     demo: "https://gestor-dnd.vercel.app",
     codigo: "https://github.com/Heyther-vergara/Gestor-dnd",

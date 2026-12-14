@@ -1,8 +1,20 @@
 @import "tailwindcss";
 
+/* Paleta azul: de azul acero a marino casi negro */
 @theme inline {
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
+  --color-marino-950: #050b16;
+  --color-marino-900: #0a1527;
+  --color-marino-850: #0c1d36;
+  --color-marino-800: #0f2a4a;
+  --color-marino-700: #173d66;
+  --color-marino-600: #1e4a78;
+  --color-marino-500: #285684;
+  --color-cielo-200: #c4dcf5;
+  --color-cielo-300: #9cc3ec;
+  --color-cielo-400: #6fa5dc;
 }
 
 html {
