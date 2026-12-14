@@ -24,15 +24,34 @@ export const perfil = {
   ],
 };
 
+export const cifras = [
+  { valor: "100%", etiqueta: "TypeScript estricto", chip: "Código tipado" },
+  { valor: "RLS", etiqueta: "Seguridad en la base de datos", chip: "Probada con tests" },
+  { valor: "390 px", etiqueta: "Diseño desde el celular", chip: "Responsive" },
+  { valor: "CI/CD", etiqueta: "Pruebas y despliegue automáticos", chip: "GitHub + Vercel" },
+];
+
 export const servicios = [
   {
+    icono: "web",
     titulo: "Páginas web",
     descripcion:
       "Sitios rápidos y adaptados al celular para negocios, profesionales y emprendimientos.",
+    detalles: [
+      ["Diseño", "Responsive"],
+      ["Velocidad", "Optimizada"],
+      ["Publicación", "Incluida"],
+    ],
   },
   {
+    icono: "app",
     titulo: "Aplicaciones web",
     descripcion:
       "Sistemas a la medida con usuarios, inicio de sesión (incluido Google), base de datos y panel de gestión.",
+    detalles: [
+      ["Usuarios", "Login y Google"],
+      ["Base de datos", "Supabase"],
+      ["Seguridad", "Desde el día 1"],
+    ],
   },
-];
+] as const;
